@@ -34,7 +34,6 @@ function renderPricing(f) {
   const plans = (f.paketler || []).map((p) => `      <article class="plan${p.one_cikan ? ' featured' : ''} reveal">
         ${p.rozet ? `<span class="badge">${esc(p.rozet)}</span>\n        ` : ''}<h3>${esc(p.ad)}</h3>
         <p class="for">${esc(p.kimin_icin)}</p>
-        <div class="price"><span class="big">${esc(p.fiyat)} <small>${esc(p.fiyat_birimi)}</small></span><span class="sub">${rich(p.fiyat_alt_yazi)}</span></div>
         <ul>${(p.ozellikler || []).map((o) => `<li>${CHECK}<span>${esc(o)}</span></li>`).join('')}</ul>
         <a class="btn ${p.one_cikan ? 'btn-coral' : 'btn-ghost'}" href="${esc(wa(`Merhaba, ${p.ad} paketi hakkında bilgi almak istiyorum.`))}">Teklif alın</a>
       </article>`).join('\n');
@@ -44,7 +43,7 @@ function renderPricing(f) {
     `<tr><td>${esc(r.ozellik)}</td>${cell(r.vitrin)}${cell(r.sahne)}${cell(r.prestij)}</tr>`).join('');
 
   const extras = (f.ek_hizmetler || []).map((x) =>
-    `      <div class="extra reveal"><h3>${esc(x.ad)}</h3><span class="from">${esc(x.fiyat)}</span>${x.fiyat_notu ? `<span class="alt">${esc(x.fiyat_notu)}</span>` : ''}<p>${esc(x.aciklama)}</p><a href="${esc(wa(`Merhaba, ${x.ad} için bilgi almak istiyorum.`))}">${esc(x.buton_yazisi || 'Teklif alın')} →</a></div>`).join('\n');
+    `      <div class="extra reveal"><h3>${esc(x.ad)}</h3><p>${esc(x.aciklama)}</p><a href="${esc(wa(`Merhaba, ${x.ad} için bilgi almak istiyorum.`))}">${esc(x.buton_yazisi || 'Teklif alın')} →</a></div>`).join('\n');
 
   const notes = (f.notlar || []).map((n) => `      <li>${esc(n)}</li>`).join('\n');
 
@@ -108,7 +107,7 @@ let html = template
   .replace('<!--CMS:sss-->', renderFaq(read('sss.json')));
 fs.writeFileSync(path.join(DIST, 'index.html'), html);
 
-// Sahne sayfası (onn.agency/sahne/): fiyat ve SSS verisi panelden gelir.
+// Sahne sayfası (onn.agency/sahne/): paket ve SSS verisi panelden gelir.
 if (exists('sahne.html')) {
   const j = (p) => JSON.stringify(read(p)).replace(/<\//g, '<\\/');
   const sahne = fs.readFileSync(path.join(ROOT, 'sahne.html'), 'utf8')

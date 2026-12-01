@@ -5,7 +5,7 @@ media:
 
 content:
   - name: fiyatlar
-    label: Fiyatlar
+    label: Paketler
     type: file
     path: fiyatlar.json
     format: json
@@ -16,13 +16,10 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: "{ad} · {fiyat}"
+            summary: "{ad}"
         fields:
           - { name: ad, label: Paket adı, type: string, required: true }
           - { name: kimin_icin, label: Kimin için, type: text }
-          - { name: fiyat, label: Fiyat, type: string, description: "Örnek: 5.999 TL" }
-          - { name: fiyat_birimi, label: Fiyat birimi, type: string, description: "Örnek: kurulum ya da / ay" }
-          - { name: fiyat_alt_yazi, label: Fiyatın altındaki yazı, type: string, description: "Kalın yazmak için iki yıldız arasına alın: **yıllık 1.499 TL**" }
           - { name: ozellikler, label: Özellikler, type: string, list: true }
           - { name: one_cikan, label: Öne çıkan paket, type: boolean, description: "Açıksa kart koyu renkte ve turuncu butonlu görünür" }
           - { name: rozet, label: Rozet yazısı, type: string, description: "Örnek: En kapsamlı. Boş bırakılabilir." }
@@ -46,14 +43,12 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: "{ad} · {fiyat}"
+            summary: "{ad}"
         fields:
           - { name: ad, label: Hizmet adı, type: string }
-          - { name: fiyat, label: Fiyat, type: string }
-          - { name: fiyat_notu, label: Fiyat notu, type: string, description: "Örnek: Prestij paketinde 3.999 TL. Boş bırakılabilir." }
           - { name: aciklama, label: Açıklama, type: text }
           - { name: buton_yazisi, label: Buton yazısı, type: string, default: "Teklif alın" }
-      - { name: notlar, label: Fiyat notları, type: text, list: true }
+      - { name: notlar, label: Paket notları, type: text, list: true }
 
   - name: sss
     label: Sıkça sorulanlar
@@ -78,4 +73,4 @@ content:
     path: iletisim.json
     format: json
     fields:
-      - { name: whatsapp, label: WhatsApp numarası, type: string, description: "Başında + olmadan, ülke koduyla: 905511669603. Fiyat butonlarındaki WhatsApp bağlantıları bunu kullanır." }
+      - { name: whatsapp, label: WhatsApp numarası, type: string, description: "Başında + olmadan, ülke koduyla: 905511669603. Teklif butonlarındaki WhatsApp bağlantıları bunu kullanır." }

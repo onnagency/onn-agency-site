@@ -3,24 +3,17 @@
     {
       "ad": "Vitrin",
       "kimin_icin": "İşletmesini internette sade ve düzgün tanıtmak isteyenler için.",
-      "fiyat": "6.499 TL",
-      "fiyat_birimi": "kurulum",
-      "fiyat_alt_yazi": "Tek seferlik · İsteğe bağlı bakım: **yıllık 1.499 TL**",
       "ozellikler": [
         "Mobil uyumlu tanıtım sitesi",
         "Ana sayfa, hakkımızda, hizmetler, iletişim",
         "Fotoğraf galerisi",
-        "Google Haritalar konumu ve WhatsApp butonu",
-        "Aylık ücret yok, tek seferlik ödeme"
+        "Google Haritalar konumu ve WhatsApp butonu"
       ],
       "one_cikan": false
     },
     {
       "ad": "Kadraj",
       "kimin_icin": "Daha fazla içerik ve özellik isteyen, menüsünü ya da ürünlerini detaylı göstermek isteyen işletmeler için.",
-      "fiyat": "9.499 TL",
-      "fiyat_birimi": "kurulum",
-      "fiyat_alt_yazi": "Tek seferlik · İlk yıl bakım dahil, sonra **yıllık 1.499 TL**",
       "ozellikler": [
         "Kapsamlı kurumsal web sitesi",
         "Geniş galeri, menü ya da ürün sayfaları",
@@ -32,9 +25,6 @@
     {
       "ad": "Prestij",
       "kimin_icin": "Sitesiyle birlikte reklamla yeni müşteri kazanmak isteyen işletmeler için.",
-      "fiyat": "11.999 TL",
-      "fiyat_birimi": "/ ay",
-      "fiyat_alt_yazi": "Kurulum: **10.999 TL** · En az 3 ay",
       "ozellikler": [
         "Kadraj’daki kapsamlı site, bakım dahil",
         "Kapsamlı SEO: yerel aramalar ve Search Console takibi",
@@ -104,7 +94,7 @@
     },
     {
       "ozellik": "Bakım ve küçük güncellemeler",
-      "vitrin": "İsteğe bağlı · yıllık 1.499 TL",
+      "vitrin": "İsteğe bağlı",
       "sahne": "İlk yıl dahil",
       "prestij": "Dahil"
     },
@@ -142,48 +132,39 @@
   "ek_hizmetler": [
     {
       "ad": "İlk Işık · Google İşletme Profili",
-      "fiyat": "1.799 TL",
-      "fiyat_notu": "Tek seferlik · Aylık ücret yok",
-      "aciklama": "Henüz site istemiyorsanız buradan başlayın. Google İşletme Profili kurulumu ve doğrulama desteği, işletme fotoğrafları, masaya koyacağınız yorum QR kartı, Instagram için tek link sayfası ve 30. günde kısa sonuç raporu. 60 gün içinde Vitrin veya Kadraj alırsanız bu ücret paket fiyatından düşülür.",
+      "aciklama": "Henüz site istemiyorsanız buradan başlayın. Google İşletme Profili kurulumu ve doğrulama desteği, işletme fotoğrafları, masaya koyacağınız yorum QR kartı, Instagram için tek link sayfası ve 30. günde kısa sonuç raporu. 60 gün içinde Vitrin veya Kadraj alırsanız İlk Işık ücreti paketten düşülür.",
       "buton_yazisi": "Teklif alın"
     },
     {
       "ad": "Google ve Meta reklam yönetimi",
-      "fiyat": "14.999 TL / ay",
-      "fiyat_notu": "Prestij paketinde 11.999 TL",
-      "aciklama": "Siteniz varsa ya da sadece reklam istiyorsanız. Instagram, Facebook ve Google reklamları, yeniden hedefleme ve haftalık rapor. En az 3 ay; reklam bütçesi ayrıdır.",
+      "aciklama": "Siteniz varsa ya da sadece reklam istiyorsanız. Instagram, Facebook ve Google reklamları, yeniden hedefleme ve haftalık rapor. En az 3 ay; reklam bütçesi ayrıdır. Prestij paketinde dahildir.",
       "buton_yazisi": "Teklif alın"
     },
     {
       "ad": "E-ticaret",
-      "fiyat": "Fiyatı birlikte belirleyelim",
-      "aciklama": "Her online mağaza farklı: ürün sayısı, ödeme altyapısı, kargo ve entegrasyonlar fiyatı değiştirir. İhtiyaçlarınızı anlatın, size özel fiyatı birlikte netleştirelim.",
+      "aciklama": "Her online mağaza farklı: ürün sayısı, ödeme altyapısı, kargo ve entegrasyonlar kapsamı belirler. İhtiyaçlarınızı anlatın, size özel teklifi birlikte netleştirelim.",
       "buton_yazisi": "İhtiyacınızı anlatın"
     },
     {
       "ad": "Ürün fotoğrafı",
-      "fiyat": "1.999 TL",
-      "aciklama": "Samsun’da yerinde çekim. 10 ürüne kadar 1.999 TL, sonraki her ürün için 149 TL eklenir.",
+      "aciklama": "Samsun’da yerinde çekim. Siteniz, mağazanız ve reklamlarınız için hazır görseller.",
       "buton_yazisi": "Teklif alın"
     },
     {
       "ad": "Mobil uygulama",
-      "fiyat": "Fiyatı birlikte belirleyelim",
       "aciklama": "Her pakete ek alınabilir. Sadakat kartı, sipariş ve bildirim özellikleri işletmenize göre planlanır.",
       "buton_yazisi": "İhtiyacınızı anlatın"
     },
     {
       "ad": "Seslendirme",
-      "fiyat": "Fiyatı birlikte belirleyelim",
-      "aciklama": "Reklam, tanıtım videosu ve sosyal medya içerikleriniz için profesyonel seslendirme. Metnin uzunluğu ve kullanılacağı yere göre fiyatı birlikte netleştirelim.",
+      "aciklama": "Reklam, tanıtım videosu ve sosyal medya içerikleriniz için profesyonel seslendirme. Metnin uzunluğu ve kullanılacağı yere göre kapsamı birlikte netleştirelim.",
       "buton_yazisi": "İhtiyacınızı anlatın"
     }
   ],
   "notlar": [
-    "Fiyatlara KDV dahil değildir.",
     "Sayfa sayısı ve içerik, ilk görüşmede ihtiyacınıza göre birlikte belirlenir.",
-    "Kaydırdıkça hikâye anlatan, animasyonlu özel tasarımlar (sahne tasarımı) paket fiyatlarına dahil değildir; kapsamına göre ayrıca fiyatlandırılır.",
-    "Reklam bütçesi, alan adı ücreti ve uygulama mağazası hesap ücretleri fiyatlara dahil değildir.",
+    "Kaydırdıkça hikâye anlatan, animasyonlu özel tasarımlar (sahne tasarımı) paketlere dahil değildir; kapsamına göre ayrıca teklif verilir.",
+    "Reklam bütçesi, alan adı ve uygulama mağazası hesap ücretleri paketlere dahil değildir.",
     "Temel SEO: başlıklar, site haritası ve Google kaydı. Kapsamlı SEO: buna ek olarak yerel aramalara göre düzen ve aylık takip. SEO, Google’da sıralama garantisi vermez.",
     "Aylık hizmetlerde en az 3 aylık çalışma süresi vardır."
   ]
