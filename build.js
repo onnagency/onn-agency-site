@@ -82,7 +82,7 @@ fs.mkdirSync(DIST, { recursive: true });
 // Diğer küçük index dosyası panele yönlendirme sayfasıdır (/admin).
 let template = null;
 for (const name of fs.readdirSync(ROOT)) {
-  if (!/\.html$/i.test(name) || name === 'gizlilik.html' || name === 'sahne.html') continue;
+  if (!/\.html$/i.test(name) || name === 'gizlilik.html' || name === 'sahne.html' || name === 'performans.html') continue;
   const html = fs.readFileSync(path.join(ROOT, name), 'utf8');
   if (html.includes('<!--CMS:fiyatlar-->')) template = html;
   else if (/pagescms/i.test(html)) put(name, 'admin/index.html');
@@ -116,5 +116,10 @@ if (exists('sahne.html')) {
     .replace('<!--CMS:fiyatlar-->', () => renderPricing(read('fiyatlar.json')));
   fs.mkdirSync(path.join(DIST, 'sahne'), { recursive: true });
   fs.writeFileSync(path.join(DIST, 'sahne', 'index.html'), sahne);
+}
+// Performans pazarlama sayfası (onn.agency/performans/)
+if (exists('performans.html')) {
+  fs.mkdirSync(path.join(DIST, 'performans'), { recursive: true });
+  put('performans.html', 'performans/index.html');
 }
 console.log('Site derlendi: dist/');

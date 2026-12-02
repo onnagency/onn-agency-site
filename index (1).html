@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONN Agency — Samsun için dijital ajans</title>
-<meta name="description" content="ONN Agency; Samsun'daki işletmeler için web sitesi, e-ticaret, Google ve Meta reklamları, ürün fotoğrafı, mobil uygulama ve seslendirme hizmeti sunar.">
+<meta name="description" content="ONN Agency; Samsun'daki işletmeler için web sitesi, e-ticaret, performans pazarlama (Google ve Meta reklamları), ürün fotoğrafı, mobil uygulama ve seslendirme hizmeti sunar.">
 <meta name="theme-color" content="#0E3B43">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta property="og:title" content="ONN Agency — Markanın yeni günü">
-<meta property="og:description" content="Samsun'daki işletmeler için web siteleri, e-ticaret ve reklam.">
+<meta property="og:description" content="Samsun'daki işletmeler için web siteleri, e-ticaret ve performans pazarlama.">
 <meta property="og:image" content="https://onn.agency/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -102,7 +102,7 @@ header.scrolled .brand-head .wm-onn{font-size:28px}
 .menu-links{list-style:none;margin:0;padding:0;counter-reset:m}
 .menu-links li{counter-increment:m;transform:translateY(18px);opacity:0;transition:transform .5s ease, opacity .5s ease}
 .menu-panel.open .menu-links li{transform:none;opacity:1}
-.menu-panel.open .menu-links li:nth-child(2){transition-delay:.04s}.menu-panel.open .menu-links li:nth-child(3){transition-delay:.08s}.menu-panel.open .menu-links li:nth-child(4){transition-delay:.12s}.menu-panel.open .menu-links li:nth-child(5){transition-delay:.16s}.menu-panel.open .menu-links li:nth-child(6){transition-delay:.2s}.menu-panel.open .menu-links li:nth-child(7){transition-delay:.24s}
+.menu-panel.open .menu-links li:nth-child(2){transition-delay:.04s}.menu-panel.open .menu-links li:nth-child(3){transition-delay:.08s}.menu-panel.open .menu-links li:nth-child(4){transition-delay:.12s}.menu-panel.open .menu-links li:nth-child(5){transition-delay:.16s}.menu-panel.open .menu-links li:nth-child(6){transition-delay:.2s}.menu-panel.open .menu-links li:nth-child(7){transition-delay:.24s}.menu-panel.open .menu-links li:nth-child(8){transition-delay:.28s}
 .menu-links a{display:flex;align-items:baseline;gap:20px;padding:6px 0;text-decoration:none;font-family:var(--display);font-weight:700;font-size:clamp(34px,5.4vw,64px);line-height:1.08;letter-spacing:-.03em;transition:color .2s, padding .2s}
 .menu-links a::before{content:"0" counter(m);font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:2px;color:var(--coral);min-width:26px}
 .menu-links a:hover{color:var(--coral);padding-left:10px}
@@ -388,7 +388,7 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 
-@media (min-width:961px){.svc-cta{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.3fr auto;align-items:center;gap:28px}.svc-cta .sfoot{margin-top:0;padding-top:0;gap:16px}}
+@media (min-width:961px){.svc-cta{grid-column:span 2}}
 .extras{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media (max-width:1100px){.extras{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.extras{grid-template-columns:1fr}}
@@ -432,9 +432,36 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
 .sahne-cta b{font-family:var(--display);font-size:24px;letter-spacing:-.02em;display:block}
 .sahne-cta span{color:#A9C4C1;font-size:15px}
 .sahne-cta i{font-style:normal;color:var(--coral);font-weight:600;white-space:nowrap}
+/* performans pazarlama — ayrı bölüm */
+.perf{position:relative;overflow:hidden;background:var(--deep);color:var(--sand)}
+.perf-glow{position:absolute;right:-10%;bottom:-55%;width:min(900px,120vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,122,89,.35) 0%,rgba(255,122,89,.12) 35%,rgba(255,122,89,0) 65%);pointer-events:none}
+.perf .wrap{position:relative}
+.perf .eyebrow{color:var(--coral)}
+.perf h2 em{font-style:normal;color:var(--coral)}
+.perf .lead{color:#A9C4C1;margin-top:22px}
+.perf-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.perf-list{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.perf-list li{border-top:2px solid #1E5560;padding-top:14px}
+.perf-list b{display:block;font-family:var(--display);font-size:17px;font-weight:600}
+.perf-list span{display:block;margin-top:4px;color:#A9C4C1;font-size:14.5px;line-height:1.5}
+.perf-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.perf-board{background:#12424B;border:1px solid #1E5560;border-radius:20px;padding:26px}
+.pb-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.pb-head span{font-family:var(--display);font-weight:600;font-size:18px}
+.pb-head small{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#A9C4C1;font-weight:600}
+.pb-kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pb-kpis div{background:var(--deep);border:1px solid #1E5560;border-radius:12px;padding:14px 16px}
+.pb-kpis small{display:block;font:500 12px "JetBrains Mono",monospace;letter-spacing:1px;color:var(--coral)}
+.pb-kpis b{display:block;font-family:var(--display);font-size:20px;margin-top:4px}
+.pb-kpis span{display:block;font-size:13px;color:#A9C4C1;line-height:1.45;margin-top:2px}
+.pb-chart{margin-top:14px;height:150px;background:rgba(6,28,34,.55)}
+.pb-chart span{background:#2E6E78}
+.pb-note{margin:14px 0 0;font-size:13px;color:#A9C4C1}
+@media (max-width:960px){.perf-grid{grid-template-columns:1fr;gap:40px}}
+@media (max-width:560px){.perf-list{grid-template-columns:1fr}.pb-kpis{grid-template-columns:1fr 1fr}.perf-board{padding:18px}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"ONN Agency","url":"https://onn.agency/","logo":"https://onn.agency/assets/favicon.png","image":"https://onn.agency/assets/og.png","description":"Samsun'daki işletmeler için web sitesi, e-ticaret, Google ve Meta reklam yönetimi, ürün fotoğrafı, mobil uygulama ve seslendirme.","telephone":"+905511669603","email":"info@onn.agency","address":{"@type":"PostalAddress","addressRegion":"Samsun","addressCountry":"TR"},"areaServed":{"@type":"AdministrativeArea","name":"Samsun"},"sameAs":["https://www.instagram.com/onn.agency/"],"knowsLanguage":"tr","foundingDate":"2026"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ONN Agency","url":"https://onn.agency/","logo":"https://onn.agency/assets/favicon.png","image":"https://onn.agency/assets/og.png","description":"Samsun'daki işletmeler için web sitesi, e-ticaret, performans pazarlama (Google ve Meta reklam yönetimi), ürün fotoğrafı, mobil uygulama ve seslendirme.","telephone":"+905511669603","email":"info@onn.agency","address":{"@type":"PostalAddress","addressRegion":"Samsun","addressCountry":"TR"},"areaServed":{"@type":"AdministrativeArea","name":"Samsun"},"sameAs":["https://www.instagram.com/onn.agency/"],"knowsLanguage":"tr","foundingDate":"2026"}
 </script>
 </head>
 <body>
@@ -460,6 +487,7 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
     <nav aria-label="Ana menü">
       <ul class="menu-links" id="menu">
         <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#performans">Performans pazarlama</a></li>
         <li><a href="#isler">İşler</a></li>
         <li><a href="#fiyatlar">Paketler</a></li>
         <li><a href="#sss">SSS</a></li>
@@ -486,12 +514,12 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
     <div class="sh-chap" data-r="0,.17">
       <p class="hx-pill"><span class="dot" aria-hidden="true"></span>Samsun · Dijital ajans</p>
       <h1>Markanın<br>yeni günü<span class="dot">.</span></h1>
-      <p class="sh-lead">Yerel işletmeler için web siteleri, e-ticaret ve reklam. Modern, hızlı ve esnaf bütçesine uygun.</p>
+      <p class="sh-lead">Yerel işletmeler için web siteleri, e-ticaret ve performans pazarlama. Modern, hızlı ve esnaf bütçesine uygun.</p>
       <div class="sh-ctas">
         <a class="btn btn-coral" href="#iletisim">Projenizi konuşalım <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-line" href="#fiyatlar">Paketleri görün</a>
       </div>
-      <ul class="hx-tags sh-tags" aria-label="Hizmetler"><li>Web siteleri</li><li>E-ticaret</li><li>Google ve Meta reklamları</li><li>Ürün fotoğrafı</li><li>Mobil uygulama</li><li>Seslendirme</li></ul>
+      <ul class="hx-tags sh-tags" aria-label="Hizmetler"><li>Web siteleri</li><li>E-ticaret</li><li>Performans pazarlama</li><li>Ürün fotoğrafı</li><li>Mobil uygulama</li><li>Seslendirme</li></ul>
     </div>
 
     <div class="sh-chap" data-r=".22,.55" aria-hidden="true">
@@ -519,8 +547,8 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
 <section class="services" id="hizmetler">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div><p class="eyebrow">Hizmetler</p><h2>Dijitalde ihtiyacınız<br>olan her şey, tek yerde.</h2></div>
-      <p class="lead">Sitenizi kuruyor, reklamlarınızı yönetiyor, işletmenizi Google’da görünür yapıyoruz. Tek muhatap, tek fatura.</p>
+      <div><p class="eyebrow">Hizmetler · Web ve prodüksiyon</p><h2>Dijitalde ihtiyacınız<br>olan her şey, tek yerde.</h2></div>
+      <p class="lead">Sitenizi kuruyor, işletmenizi Google’da görünür yapıyor, çekim ve seslendirmeyle markanızı tamamlıyoruz. Reklamla müşteri kazanmak için <a href="#performans" style="color:var(--coral-text);font-weight:600">Performans pazarlama</a> bölümüne geçin.</p>
     </div>
     <div class="bento">
       <a class="svc svc-web reveal" href="#fiyatlar">
@@ -547,33 +575,23 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
         <p>Ürünlerinizi internetten satabileceğiniz, ödeme ve kargoya hazır online mağaza.</p>
         <span class="sfoot"><span class="tagline">Size özel teklif</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
-      <a class="svc svc-ads reveal" href="#fiyatlar">
-        <div class="txt">
-          <span class="num">04</span>
-          <h3>Google ve Meta reklamları</h3>
-          <p>Doğru kitleye, ölçülebilir bütçeyle. Sitenizi ziyaret edenleri yeniden yakalar, her hafta ne kazandığınızı raporlarız.</p>
-          <ul><li>Instagram ve Facebook</li><li>Google arama</li><li>Yeniden hedefleme</li><li>Haftalık rapor</li></ul>
-          <span class="sfoot"><span class="tagline">Prestij paketinde dahil</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-        </div>
-        <div class="chart" aria-hidden="true"><span style="height:28%"></span><span style="height:40%"></span><span style="height:52%"></span><span style="height:66%"></span><span style="height:82%"></span><span style="height:100%"></span></div>
-      </a>
       <a class="svc reveal" href="#fiyatlar">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E3B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-        <span class="num">05</span>
+        <span class="num">04</span>
         <h3>Ürün fotoğrafı</h3>
         <p>Samsun’da yerinde çekim. Siteniz, mağazanız ve reklamlarınız için hazır görseller.</p>
         <span class="sfoot"><span class="tagline">Teklif alın</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
       <a class="svc reveal" href="#fiyatlar">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E3B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
-        <span class="num">06</span>
+        <span class="num">05</span>
         <h3>Mobil uygulama</h3>
         <p>İşletmenize özel iOS ve Android uygulaması; sipariş, sadakat kartı, bildirim.</p>
         <span class="sfoot"><span class="tagline">Size özel teklif</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
       <a class="svc reveal" href="#fiyatlar">
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E3B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg></div>
-        <span class="num">07</span>
+        <span class="num">06</span>
         <h3>Seslendirme</h3>
         <p>Reklam, tanıtım videosu ve sosyal medya içerikleriniz için profesyonel seslendirme.</p>
         <span class="sfoot"><span class="tagline">Size özel teklif</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
@@ -583,6 +601,40 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
         <p>İşletmenizi anlatın, size en uygun ve en ekonomik yolu birlikte bulalım. İlk görüşme ücretsiz.</p>
         <span class="sfoot">WhatsApp’tan yazın <span class="arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
       </a>
+    </div>
+  </div>
+</section>
+
+<section class="perf" id="performans">
+  <div class="perf-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="perf-grid">
+      <div class="perf-txt reveal">
+        <p class="eyebrow">Performans pazarlama</p>
+        <h2>Reklama değil,<br><em>sonuca</em> bütçe ayırın.</h2>
+        <p class="lead">Meta ve Google reklamlarınızı ölçerek yönetiyoruz. Her liranın kaç mesaj, arama, rezervasyon ya da satış getirdiğini görürsünüz; işe yarayana bütçe ekler, yaramayanı durdururuz.</p>
+        <ul class="perf-list">
+          <li><b>Ölçüm altyapısı</b><span>Meta Pixel, Dönüşüm API’si, Google Analytics 4 ve etiket kurulumu</span></li>
+          <li><b>Meta ve Google reklamları</b><span>Instagram, Facebook, Google Arama, Haritalar ve YouTube</span></li>
+          <li><b>Kreatif test</b><span>Görsel, video ve metinleri karşılaştırmalı test ederek seçmek</span></li>
+          <li><b>Yeniden hedefleme ve ölçekleme</b><span>Sizi tanıyan kitleyi geri çağırmak, kazanan reklamı büyütmek</span></li>
+        </ul>
+        <div class="perf-ctas">
+          <a class="btn btn-coral" href="performans/">Performans pazarlamayı inceleyin <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-line" href="https://wa.me/905511669603?text=Merhaba%2C%20performans%20pazarlama%20(reklam%20y%C3%B6netimi)%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">WhatsApp’tan yazın</a>
+        </div>
+      </div>
+      <div class="perf-board reveal" aria-label="Takip ettiğimiz ölçümler">
+        <div class="pb-head"><span>Haftalık rapor</span><small>Örnek görünüm</small></div>
+        <div class="pb-kpis">
+          <div><small>ROAS</small><b>Getiri</b><span>Harcanan 1 TL’nin geri dönüşü</span></div>
+          <div><small>CPA</small><b>Maliyet</b><span>Bir müşteriyi kazanma bedeli</span></div>
+          <div><small>Dönüşüm</small><b>Sonuç</b><span>Mesaj, arama, rezervasyon, satış</span></div>
+          <div><small>CTR</small><b>İlgi</b><span>Reklamı görüp tıklayan oranı</span></div>
+        </div>
+        <div class="chart pb-chart" aria-hidden="true"><span style="height:30%"></span><span style="height:38%"></span><span style="height:47%"></span><span style="height:58%"></span><span style="height:72%"></span><span style="height:88%"></span><span style="height:100%"></span></div>
+        <p class="pb-note">Reklam bütçesi ayrıdır, reklam hesabı sizin adınıza açılır ve verisi sizde kalır.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -696,7 +748,7 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
       <svg class="mark" viewBox="800 1000 10400 10400" fill="none" aria-hidden="true" shape-rendering="geometricPrecision"><path d="M3600 8400 A2400 2400 0 0 1 8400 8400 Z" fill="#FF7A59"/><path d="M2200 8400 V5400 A3800 3800 0 0 1 9800 5400 V8400" stroke="currentColor" stroke-width="1000"/><path d="M1200 8400 H10800" stroke="currentColor" stroke-width="800" stroke-linecap="round"/><path d="M4000 9800 H8000 M5000 11000 H7000" stroke="currentColor" stroke-width="600" stroke-linecap="round"/></svg>
       <div class="fact"><small>Kuruluş</small><span>2026, Samsun</span></div>
       <div class="fact"><small>Hizmet bölgesi</small><span>Samsun ve çevresi</span></div>
-      <div class="fact"><small>Uzmanlık</small><span>Web, e-ticaret, reklam</span></div>
+      <div class="fact"><small>Uzmanlık</small><span>Web, e-ticaret, performans pazarlama</span></div>
       <blockquote>Logomuzdaki güneş, Karadeniz’de her sabah doğan güneş. Çünkü her iş, bir markanın <em>yeni günü</em>.</blockquote>
     </aside>
   </div>
@@ -741,7 +793,7 @@ footer{padding:48px 0 40px;color:var(--muted);font-size:14px}
   <div class="wrap">
     <div class="foot">
       <span class="brand brand-foot"><svg class="mark" width="40" height="40" viewBox="800 1000 10400 10400" fill="none" aria-hidden="true" shape-rendering="geometricPrecision"><path d="M3600 8400 A2400 2400 0 0 1 8400 8400 Z" fill="#FF7A59"/><path d="M2200 8400 V5400 A3800 3800 0 0 1 9800 5400 V8400" stroke="currentColor" stroke-width="1000"/><path d="M1200 8400 H10800" stroke="currentColor" stroke-width="800" stroke-linecap="round"/><path d="M4000 9800 H8000 M5000 11000 H7000" stroke="currentColor" stroke-width="600" stroke-linecap="round"/></svg><span class="wm"><span class="wm-onn">onn</span><span class="wm-ag">AGENCY</span></span></span>
-      <nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="#isler">İşler</a><a href="#fiyatlar">Paketler</a><a href="#sss">SSS</a><a href="#surec">Süreç</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+      <nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="performans/">Performans pazarlama</a><a href="#isler">İşler</a><a href="#fiyatlar">Paketler</a><a href="#sss">SSS</a><a href="#surec">Süreç</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
       <span>Samsun</span>
     </div>
     <p class="legal">© <span id="yil">2026</span> ONN Agency. Tüm hakları saklıdır. Bu sitedeki tasarım, metin ve görsellerin izinsiz kopyalanması ve kullanılması yasaktır. Örnek çalışmalar, ONN Agency’nin tasarım anlayışını göstermek amacıyla hazırlanmıştır. <a href="gizlilik.html">Gizlilik ve Çerez Politikası</a> · <button type="button" id="ckOpen">Çerez tercihleri</button></p>
