@@ -21,7 +21,7 @@ content:
           - { name: ad, label: Paket adı, type: string, required: true }
           - { name: kimin_icin, label: Kimin için, type: text }
           - { name: ozellikler, label: Özellikler, type: string, list: true }
-          - { name: one_cikan, label: Öne çıkan paket, type: boolean, description: "Açıksa kart koyu renkte ve turuncu butonlu görünür" }
+          - { name: one_cikan, label: Öne çıkan paket, type: boolean, description: "Açıksa kart koyu renkte ve turkuaz butonlu görünür" }
           - { name: rozet, label: Rozet yazısı, type: string, description: "Örnek: En kapsamlı. Boş bırakılabilir." }
       - { name: ortak_not, label: Kartların altındaki ortak not, type: text }
       - name: karsilastirma

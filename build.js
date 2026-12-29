@@ -23,7 +23,7 @@ const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const iletisim = read('iletisim.json');
 const wa = (text) => `https://wa.me/${String(iletisim.whatsapp || '').replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
 
-const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#FF7A59" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="#0DBCC7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 
 function cell(v) {
   const no = /^(yok|-|—)?$/i.test(String(v || '').trim());
@@ -35,7 +35,7 @@ function renderPricing(f) {
         ${p.rozet ? `<span class="badge">${esc(p.rozet)}</span>\n        ` : ''}<h3>${esc(p.ad)}</h3>
         <p class="for">${esc(p.kimin_icin)}</p>
         <ul>${(p.ozellikler || []).map((o) => `<li>${CHECK}<span>${esc(o)}</span></li>`).join('')}</ul>
-        <a class="btn ${p.one_cikan ? 'btn-coral' : 'btn-ghost'}" href="${esc(wa(`Merhaba, ${p.ad} paketi hakkında bilgi almak istiyorum.`))}">Teklif alın</a>
+        <a class="btn ${p.one_cikan ? 'btn-turk' : 'btn-ghost'}" href="${esc(wa(`Merhaba, ${p.ad} paketi hakkında bilgi almak istiyorum.`))}">Teklif alın</a>
       </article>`).join('\n');
 
   const names = (f.paketler || []).map((p) => p.ad);
@@ -95,6 +95,7 @@ for (const name of fs.readdirSync(ROOT)) {
   if (/\.webp$|\.jpe?g$/i.test(name)) put(name, 'assets/img/' + name);
   else if (/\.(png|svg)$/i.test(name)) put(name, 'assets/' + name);
   else if (['gizlilik.html', 'robots.txt', 'sitemap.xml', 'site.webmanifest', 'CNAME'].includes(name)) put(name, name);
+  else if (name === 'onn-sahne.js') put(name, 'assets/' + name); // giriş sahnesi
   if (name === 'favicon.ico' || name === 'apple-touch-icon.png') put(name, name); // tarayıcıların kökte aradığı ikonlar
 }
 // Panelden yüklenen görseller
