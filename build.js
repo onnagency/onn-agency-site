@@ -70,6 +70,23 @@ ${notes}
     </ul>`;
 }
 
+// Ana sayfadaki kısa paket bölümü: yalnız üç paket ve ortak not.
+function renderPaketler(f) {
+  const kart = (f.paketler || []).map((p) => `      <article class="pk"><h3>${esc(p.ad)}</h3>${p.rozet ? `<span class="rz">${esc(p.rozet)}</span>` : ''}<p>${esc(p.kimin_icin)}</p><ul>${(p.ozellikler || []).map((o) => `<li>${esc(o)}</li>`).join('')}</ul><a class="btn" href="${esc(wa(`Merhaba, ${p.ad} paketi hakkında bilgi almak istiyorum.`))}">Teklif alın</a></article>`).join('\n');
+  return `    <div class="fy-grid">\n${kart}\n    </div>\n    <p class="ort">${esc(f.ortak_not).replace(/(\d)–(\d+) /g, '$1\u2060–\u2060$2\u00a0')}</p>`;
+}
+
+// Paketler sayfası (onn.agency/paketler/): karşılaştırma, ek hizmetler ve notlar.
+const adres = (s) => String(s).split('·').pop().trim().toLocaleLowerCase('tr')
+  .replace(/[çğıöşü]/g, (h) => ({ 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u' }[h])).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+function renderTablo(f) {
+  const adlar = (f.paketler || []).slice(0, 3).map((p) => `<th scope="col">${esc(p.ad)}</th>`).join('');
+  const satir = (f.karsilastirma || []).map((r) => `<tr><td>${esc(r.ozellik)}</td>${cell(r.vitrin)}${cell(r.sahne)}${cell(r.prestij)}</tr>`).join('');
+  return `    <table><thead><tr><th scope="col"><span class="visually-hidden">Özellik</span></th>${adlar}</tr></thead><tbody>${satir}</tbody></table>`;
+}
+const renderEk = (f) => `    <dl>\n${(f.ek_hizmetler || []).map((x) => `      <div id="${adres(x.ad)}"><dt>${esc(x.ad)}</dt><dd>${esc(x.aciklama)}</dd><dd><a href="${esc(wa(`Merhaba, ${x.ad} için bilgi almak istiyorum.`))}">${esc(x.buton_yazisi || 'Teklif alın')}</a></dd></div>`).join('\n')}\n    </dl>`;
+const renderNot = (f) => `    <ul>${(f.notlar || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul>`;
+
 function renderFaq(s) {
   return (s.sorular || []).map((q) =>
     `<details class="qa reveal"><summary>${esc(q.soru)}<span class="pm" aria-hidden="true"></span></summary><p>${esc(q.cevap)}</p></details>`).join('');
@@ -82,7 +99,7 @@ fs.mkdirSync(DIST, { recursive: true });
 // Diğer küçük index dosyası panele yönlendirme sayfasıdır (/admin).
 let template = null;
 for (const name of fs.readdirSync(ROOT)) {
-  if (!/\.html$/i.test(name) || name === 'gizlilik.html' || name === 'sahne.html' || name === 'performans.html') continue;
+  if (!/\.html$/i.test(name) || name === 'gizlilik.html' || name === 'sahne.html' || name === 'performans.html' || name === 'paketler.html') continue;
   const html = fs.readFileSync(path.join(ROOT, name), 'utf8');
   if (html.includes('<!--CMS:fiyatlar-->')) template = html;
   else if (/pagescms/i.test(html)) put(name, 'admin/index.html');
@@ -104,7 +121,7 @@ if (exists('yuklemeler')) {
 }
 
 let html = template
-  .replace('<!--CMS:fiyatlar-->', renderPricing(read('fiyatlar.json')))
+  .replace('<!--CMS:fiyatlar-->', () => renderPaketler(read('fiyatlar.json')))
   .replace('<!--CMS:sss-->', renderFaq(read('sss.json')));
 fs.writeFileSync(path.join(DIST, 'index.html'), html);
 
@@ -122,5 +139,16 @@ if (exists('sahne.html')) {
 if (exists('performans.html')) {
   fs.mkdirSync(path.join(DIST, 'performans'), { recursive: true });
   put('performans.html', 'performans/index.html');
+}
+// Paketler sayfası: veriler panelden gelir.
+if (exists('paketler.html')) {
+  const f = read('fiyatlar.json');
+  const sayfa = fs.readFileSync(path.join(ROOT, 'paketler.html'), 'utf8')
+    .replace('<!--CMS:fiyat-kisa-->', () => renderPaketler(f))
+    .replace('<!--CMS:karsilastirma-->', () => renderTablo(f))
+    .replace('<!--CMS:ek-hizmetler-->', () => renderEk(f))
+    .replace('<!--CMS:notlar-->', () => renderNot(f));
+  fs.mkdirSync(path.join(DIST, 'paketler'), { recursive: true });
+  fs.writeFileSync(path.join(DIST, 'paketler', 'index.html'), sayfa);
 }
 console.log('Site derlendi: dist/');
