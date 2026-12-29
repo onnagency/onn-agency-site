@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONN Agency — Samsun için dijital ajans</title>
-<meta name="description" content="ONN Agency; Samsun'daki işletmeler için web sitesi, e-ticaret, performans pazarlama (Google ve Meta reklamları), ürün fotoğrafı, mobil uygulama ve seslendirme hizmeti sunar.">
+<meta name="description" content="ONN Agency; Samsun'daki işletmeler için web sitesi, sosyal medya yönetimi, performans pazarlama (Google ve Meta reklamları), e-ticaret, drone çekimi, mobil uygulama ve seslendirme hizmeti sunar.">
 <meta name="theme-color" content="#040605">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta property="og:title" content="ONN Agency — Markanın yeni günü">
-<meta property="og:description" content="Samsun'daki işletmeler için web siteleri, e-ticaret ve performans pazarlama.">
+<meta property="og:description" content="Samsun'daki işletmeler için web siteleri, sosyal medya yönetimi ve performans pazarlama.">
 <meta property="og:image" content="https://onn.agency/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -200,6 +200,12 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
 .hz-list .g{display:block;width:132px;height:88px}
 .hz-list b{font-size:clamp(27px,3.5vw,48px);line-height:1.02;letter-spacing:-.04em;transition:transform .3s cubic-bezier(.3,0,.1,1)}
 .hz-list span{font-size:18px;line-height:1.4;color:var(--soluk)}
+/* iki ana hizmet: web siteleri ve sosyal medya yönetimi */
+.hz-list .ana a{grid-template-columns:240px minmax(0,1fr) 32px;gap:0 40px;padding:20px 0}
+.hz-list .ana .g{width:240px;height:160px;grid-row:1/3}
+.hz-list .ana b{font-size:clamp(38px,5.7vw,78px);line-height:.98;letter-spacing:-.05em;align-self:end}
+.hz-list .ana span{grid-column:2;font-size:20px;margin-top:12px;align-self:start}
+.hz-list .ana .ok{grid-column:3;grid-row:1/3}
 .ok{width:32px;height:24px;transition:transform .3s cubic-bezier(.3,0,.1,1)}
 .hz-list a:hover b{transform:translateX(12px)}.hz-list a:hover .ok{transform:translateX(-8px)}
 .hz-son{margin:28px 0 0;font-size:18px}
@@ -261,13 +267,13 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
   .cb{height:220px;padding-top:0}.da{padding:32px 24px}
   .fy-grid{grid-template-columns:1fr}.pk,.pk:nth-child(n){min-height:0;padding:28px 24px 30px}.pk p{margin:12px 0 18px}.pk ul{margin-bottom:24px}
   .ss .wrap{grid-template-columns:1fr;gap:36px}
-  .hz-list a{grid-template-columns:84px minmax(0,1fr);gap:2px 18px;padding:14px 0}.hz-list .g{width:84px;height:56px;grid-row:1/3}.hz-list b{align-self:end}.hz-list span{font-size:15.5px;align-self:start}.hz-list .ok{display:none}
+  .hz-list a{grid-template-columns:84px minmax(0,1fr);gap:2px 18px;padding:14px 0}.hz-list .g{width:84px;height:56px;grid-row:1/3}.hz-list b{align-self:end}.hz-list span{font-size:15.5px;align-self:start}.hz-list .ok{display:none}.hz-list .ana a{grid-template-columns:114px minmax(0,1fr);gap:0 18px;padding:16px 0}.hz-list .ana .g{width:114px;height:76px}.hz-list .ana b{font-size:clamp(28px,7.9vw,44px)}.hz-list .ana span{font-size:16px;margin-top:6px}
   .pf p,.hk p,.il p{font-size:18px}
 }
 @media (prefers-reduced-motion:reduce){.cb i{transform:none;transition:none}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"ONN Agency","url":"https://onn.agency/","logo":"https://onn.agency/assets/favicon.png","image":"https://onn.agency/assets/og.png","description":"Samsun'daki işletmeler için web sitesi, e-ticaret, performans pazarlama (Google ve Meta reklam yönetimi), ürün fotoğrafı, mobil uygulama ve seslendirme.","telephone":"+905511669603","email":"info@onn.agency","address":{"@type":"PostalAddress","addressRegion":"Samsun","addressCountry":"TR"},"areaServed":{"@type":"AdministrativeArea","name":"Samsun"},"sameAs":["https://www.instagram.com/onnagency/"],"knowsLanguage":"tr","foundingDate":"2026"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ONN Agency","url":"https://onn.agency/","logo":"https://onn.agency/assets/favicon.png","image":"https://onn.agency/assets/og.png","description":"Samsun'daki işletmeler için web sitesi, sosyal medya yönetimi, performans pazarlama (Google ve Meta reklam yönetimi), e-ticaret, drone çekimi, mobil uygulama ve seslendirme.","telephone":"+905511669603","email":"info@onn.agency","address":{"@type":"PostalAddress","addressRegion":"Samsun","addressCountry":"TR"},"areaServed":{"@type":"AdministrativeArea","name":"Samsun"},"sameAs":["https://www.instagram.com/onnagency/"],"knowsLanguage":"tr","foundingDate":"2026"}
 </script>
 </head>
 <body>
@@ -319,12 +325,12 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
     <div class="sh-chap" data-r="0,.17">
       <p class="sh-num">Samsun · Dijital ajans</p>
       <h1>Markanın<br>yeni günü<span class="dot">.</span></h1>
-      <p class="sh-lead">Yerel işletmeler için web siteleri, e-ticaret ve performans pazarlama. Modern, hızlı ve esnaf bütçesine uygun.</p>
+      <p class="sh-lead">Yerel işletmeler için web siteleri, sosyal medya yönetimi ve performans pazarlama. Modern, hızlı ve esnaf bütçesine uygun.</p>
       <div class="sh-ctas">
         <a class="btn btn-turk" href="#iletisim">Projenizi konuşalım <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-line" href="#fiyatlar">Paketleri görün</a>
       </div>
-      <ul class="sh-tags" aria-label="Hizmetler"><li>Web siteleri</li><li>E-ticaret</li><li>Performans pazarlama</li><li>Ürün fotoğrafı</li><li>Mobil uygulama</li><li>Seslendirme</li></ul>
+      <ul class="sh-tags" aria-label="Hizmetler"><li>Web siteleri</li><li>Sosyal medya yönetimi</li><li>Performans pazarlama</li><li>E-ticaret</li><li>Drone çekimi</li><li>Mobil uygulama</li><li>Seslendirme</li></ul>
     </div>
 
     <div class="sh-chap" data-r=".22,.67" aria-hidden="true">
@@ -352,10 +358,11 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
   <div class="wrap">
     <h2>Dijitalde ihtiyacınız olan her şey, tek yerde.</h2>
     <ul class="hz-list">
-      <li><a href="#fiyatlar"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#040605" d="M0 0h132v88H0z"/><path fill="#FFFFFF" d="M14 16h56v13H14zM14 35h40v13H14zM14 56h32v4H14z"/><circle cx="100" cy="42" r="24" fill="#0DBCC7"/><path fill="#0DBCC7" d="M14 68h22v9H14z"/></svg><b>Web siteleri</b><span>Hızlı, mobil uyumlu; tüm hakları sizde.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
+      <li class=ana><a href="#fiyatlar"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#0DBCC7" d="M0 0h132v88H0z"/><path fill="#040605" d="M14 16h56v13H14zM14 35h40v13H14zM14 56h32v4H14zM14 68h22v9H14z"/><circle cx="100" cy="42" r="24" fill="#FFFFFF"/></svg><b>Web siteleri</b><span>Hızlı, mobil uyumlu; tüm hakları sizde.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
+      <li class=ana><a href="paketler/#sosyal-medya-yonetimi"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#040605" d="M0 0h132v88H0z"/><path fill="#0DBCC7" d="M14 12h38v64H14z"/><path fill="#040605" d="M26 32v24l18-12z"/><path fill="#FFFFFF" d="M58 12h28v28H58zM92 48h26v28H92z"/><path fill="#0DBCC7" d="M58 48h28v28H58z"/><circle cx="105" cy="26" r="14" fill="#0DBCC7"/></svg><b>Sosyal medya yönetimi</b><span>Reels ve gönderilerinizi hazırlıyor, hesabınızı düzenli yönetiyoruz.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
       <li><a href="paketler/#google-isletme-profili"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#0DBCC7" d="M0 0h132v88H0z"/><circle cx="66" cy="44" r="30" fill="#040605"/><circle cx="66" cy="44" r="12" fill="#FFFFFF"/></svg><b>Google İşletme Profili</b><span>Haritalar’da ve aramalarda doğru bilgilerle görünün.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
       <li><a href="paketler/#e-ticaret"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#040605" d="M0 0h132v88H0z"/><circle cx="50" cy="44" r="28" fill="#FFFFFF"/><circle cx="82" cy="44" r="28" fill="#0DBCC7"/><path fill="#040605" d="M66 21a28 28 0 0 1 0 46a28 28 0 0 1 0-46z"/></svg><b>E-ticaret</b><span>Ödeme ve kargoya hazır online mağaza.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
-      <li><a href="paketler/#urun-fotografi"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#0DBCC7" d="M0 0h132v88H0z"/><path fill="#040605" d="M22 14h88v60H22z"/><circle cx="66" cy="44" r="21" fill="#FFFFFF"/><path fill="#0DBCC7" d="M51.2 58.8A21 21 0 0 1 80.8 29.2z"/></svg><b>Ürün fotoğrafı</b><span>Samsun’da yerinde çekim.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
+      <li><a href="paketler/#drone-cekimi"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#0DBCC7" d="M0 0h132v88H0z"/><path stroke="#040605" stroke-width="8" d="M38 22l56 44M94 22L38 66"/><g fill="#040605"><circle cx="38" cy="22" r="16"/><circle cx="94" cy="22" r="16"/><circle cx="38" cy="66" r="16"/><circle cx="94" cy="66" r="16"/><path d="M52 32h28v24H52z"/></g><g fill="#0DBCC7"><circle cx="38" cy="22" r="8"/><circle cx="94" cy="22" r="8"/><circle cx="38" cy="66" r="8"/><circle cx="94" cy="66" r="8"/></g><circle cx="66" cy="44" r="7" fill="#FFFFFF"/></svg><b>Drone çekimi</b><span>Samsun’da havadan fotoğraf ve video.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
       <li><a href="paketler/#mobil-uygulama"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#040605" d="M0 0h132v88H0z"/><path fill="#0DBCC7" d="M47 10h24a14 14 0 0 1 14 14v54H47z"/><path fill="#040605" d="M55 22h14v5H55zM55 32h22v20H55z"/><circle cx="66" cy="65" r="5" fill="#FFFFFF"/></svg><b>Mobil uygulama</b><span>Sipariş, sadakat kartı, bildirim.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
       <li><a href="paketler/#seslendirme"><svg class="g" viewBox="0 0 132 88" aria-hidden="true"><path fill="#0DBCC7" d="M0 0h132v88H0z"/><path fill="#040605" d="M16 35h9v18h-9z"/><path fill="#040605" d="M31 23h9v42h-9z"/><path fill="#040605" d="M46 30h9v28h-9z"/><path fill="#FFFFFF" d="M61 11h9v66h-9z"/><path fill="#040605" d="M76 19h9v50h-9z"/><path fill="#040605" d="M91 33h9v22h-9z"/><path fill="#040605" d="M106 27h9v34h-9z"/></svg><b>Seslendirme</b><span>Reklam ve tanıtım videoları için.</span><svg class="ok" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M0 12h29M19 2l10 10-10 10"/></svg></a></li>
     </ul>

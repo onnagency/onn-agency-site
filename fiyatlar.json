@@ -131,6 +131,11 @@
   ],
   "ek_hizmetler": [
     {
+      "ad": "Sosyal medya yönetimi",
+      "aciklama": "Reels ve gönderilerinizi hazırlıyor, paylaşımları planlıyor, hesabınızı düzenli yönetiyoruz. Drone çekimi de eklenebilir. Aylık adedi ve kapsamı işletmenize göre birlikte belirleriz.",
+      "buton_yazisi": "Teklif alın"
+    },
+    {
       "ad": "İlk Işık · Google İşletme Profili",
       "aciklama": "Henüz site istemiyorsanız buradan başlayın. Google İşletme Profili kurulumu ve doğrulama desteği, işletme fotoğrafları, masaya koyacağınız yorum QR kartı, Instagram için tek link sayfası ve 30. günde kısa sonuç raporu. 60 gün içinde Vitrin veya Kadraj alırsanız İlk Işık ücreti paketten düşülür.",
       "buton_yazisi": "Teklif alın"
@@ -146,8 +151,8 @@
       "buton_yazisi": "İhtiyacınızı anlatın"
     },
     {
-      "ad": "Ürün fotoğrafı",
-      "aciklama": "Samsun’da yerinde çekim. Siteniz, mağazanız ve reklamlarınız için hazır görseller.",
+      "ad": "Drone çekimi",
+      "aciklama": "Samsun’da havadan fotoğraf ve video. Siteniz, sosyal medyanız ve reklamlarınız için. Uçuş, hava koşullarına ve bölge iznine göre planlanır.",
       "buton_yazisi": "Teklif alın"
     },
     {
