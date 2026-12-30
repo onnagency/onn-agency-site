@@ -1,6 +1,10 @@
 {
   "sorular": [
     {
+      "soru": "Teknolojiyle aram iyi değil, zorlanır mıyım?",
+      "cevap": "Hayır. Kurulumu biz yaparız, yeni bir program öğrenmeniz gerekmez. Müşterileriniz size yine telefonla ve WhatsApp’tan ulaşır; siz de alıştığınız gibi cevap verirsiniz. Bir değişiklik istediğinizde bize yazarsınız, biz yaparız."
+    },
+    {
       "soru": "Siteniz kaç günde hazır olur?",
       "cevap": "Talepleriniz doğrultusunda 5 ila 8 gün içinde yayında olur. Süre; logo, metin ve fotoğraflar bize ulaştığı gün başlar."
     },

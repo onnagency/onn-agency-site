@@ -17,7 +17,7 @@ function onnSahne(o){
     const r=o.stage.getBoundingClientRect();W=Math.round(r.width||innerWidth);H=o.canvas.clientHeight||innerHeight;D=Math.min(3,Math.max(2,devicePixelRatio||1));
     o.canvas.width=Math.round(W*D);o.canvas.height=Math.round(H*D);mobil=W<760;
     const hd=document.querySelector('header'),ust=Math.round(hd?hd.offsetHeight:0);
-    if(mobil)R={x:0,y:ust,w:W,h:Math.round(H*.47)-ust};
+    if(mobil){const ustler=[...o.stage.querySelectorAll('.sh-chap,.chap')].map(e=>e.offsetTop).filter(v=>v>0);R={x:0,y:ust,w:W,h:Math.max(110,Math.round(Math.min(H*.47,Math.min(H,...ustler)-22))-ust)}}
     else{const x=Math.round(W>1180?Math.max(W*.5,(W-1180)/2+644):W*.5);R={x,y:ust,w:W-x,h:H-ust}}
     son='';
   }
@@ -130,5 +130,6 @@ function onnSahne(o){
   }
   /* kapanıştaki logo: sembol + yazı birlikte ortalanır */
   const kapanis=()=>{const s=Math.min(R.w*.66/757,R.h*.66/608);return kur(R.x+R.w/2+(624-631)*s,R.y+R.h/2+(545.4-632.5)*s,s)};
+  if(document.fonts)document.fonts.ready.then(()=>dispatchEvent(new Event('resize')));   /* yazı tipi gelince yeniden ölç */
   return{ciz,boyut};
 }

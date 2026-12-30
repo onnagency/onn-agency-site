@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ONN Agency — Samsun için dijital ajans</title>
-<meta name="description" content="ONN Agency; Samsun'daki işletmeler için web sitesi, sosyal medya yönetimi, performans pazarlama (Google ve Meta reklamları), e-ticaret, drone çekimi, mobil uygulama ve seslendirme hizmeti sunar.">
+<meta name="description" content="Alışkanlıklarınızı bırakmadan yeniliğe ayak uydurmanıza yardım eden dijital ajans. Samsun'daki işletmeler için web sitesi, sosyal medya yönetimi, performans pazarlama (Google ve Meta reklamları), e-ticaret, drone çekimi, mobil uygulama ve seslendirme hizmeti sunar.">
 <meta name="theme-color" content="#040605">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <meta property="og:title" content="ONN Agency — Markanın yeni günü">
-<meta property="og:description" content="Samsun'daki işletmeler için web siteleri, sosyal medya yönetimi ve performans pazarlama.">
+<meta property="og:description" content="Alışkanlıklarınız kalsın, işiniz yenilensin. Samsun'daki işletmeler için web siteleri, sosyal medya yönetimi ve performans pazarlama.">
 <meta property="og:image" content="https://onn.agency/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -221,10 +221,12 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
 .cb i:last-child{background:var(--beyaz);margin-right:0}
 .cb.in i{transform:none}.cb i:nth-child(2){transition-delay:.06s}.cb i:nth-child(3){transition-delay:.12s}.cb i:nth-child(4){transition-delay:.18s}.cb i:nth-child(5){transition-delay:.24s}.cb i:nth-child(6){transition-delay:.3s}
 .hk{background:var(--murekkep);color:var(--beyaz)}
+.hk h2{font-size:clamp(30px,min(3.9vw,9.4vw),56px)}
+.hk p.kim{font-size:17px;margin-top:24px;padding-top:24px;border-top:1px solid rgba(255,255,255,.3)}
 .hk p{color:#D9DFDE;margin-bottom:0}.hk p strong{color:var(--beyaz)}
 .da{background:var(--beyaz);display:grid;place-items:center;padding:40px}
 .da svg{width:100%;max-width:600px;height:auto}
-.da text{font:700 44px var(--sans);letter-spacing:-.03em;text-anchor:middle}
+.da text{font:700 31px var(--sans);letter-spacing:-.03em;text-anchor:middle}
 /* paketler: basamak gibi yükselen üç blok */
 .fy{background:var(--acik)}
 .fy h2{max-width:13ch}
@@ -268,9 +270,12 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
   .fy-grid{grid-template-columns:1fr}.pk,.pk:nth-child(n){min-height:0;padding:28px 24px 30px}.pk p{margin:12px 0 18px}.pk ul{margin-bottom:24px}
   .ss .wrap{grid-template-columns:1fr;gap:36px}
   .hz-list a{grid-template-columns:84px minmax(0,1fr);gap:2px 18px;padding:14px 0}.hz-list .g{width:84px;height:56px;grid-row:1/3}.hz-list b{align-self:end}.hz-list span{font-size:15.5px;align-self:start}.hz-list .ok{display:none}.hz-list .ana a{grid-template-columns:114px minmax(0,1fr);gap:0 18px;padding:16px 0}.hz-list .ana .g{width:114px;height:76px}.hz-list .ana b{font-size:clamp(28px,7.9vw,44px)}.hz-list .ana span{font-size:16px;margin-top:6px}
+  .hk h2{font-size:min(9.4vw,52px)}
   .pf p,.hk p,.il p{font-size:18px}
 }
 @media (prefers-reduced-motion:reduce){.cb i{transform:none;transition:none}}
+@media (max-width:760px){.sh-ctas,.chap .ctas{display:flex;flex-wrap:nowrap;gap:10px}.sh-ctas .btn,.chap .ctas .btn{min-height:46px;padding:0 15px;font-size:14px;white-space:nowrap}.sh-ctas .btn svg{display:none}}
+@media (max-width:760px) and (max-height:760px){.sh-num,.chap .eyebrow,.chap .num{display:none}.sh-chap h1,.chap h1{font-size:44px}.sh-chap{bottom:80px}.sh-lead{margin:12px 0 16px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"ONN Agency","url":"https://onn.agency/","logo":"https://onn.agency/assets/favicon.png","image":"https://onn.agency/assets/og.png","description":"Samsun'daki işletmeler için web sitesi, sosyal medya yönetimi, performans pazarlama (Google ve Meta reklam yönetimi), e-ticaret, drone çekimi, mobil uygulama ve seslendirme.","telephone":"+905511669603","email":"info@onn.agency","address":{"@type":"PostalAddress","addressRegion":"Samsun","addressCountry":"TR"},"areaServed":{"@type":"AdministrativeArea","name":"Samsun"},"sameAs":["https://www.instagram.com/onnagency/"],"knowsLanguage":"tr","foundingDate":"2026"}
@@ -299,11 +304,11 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
   <div class="wrap menu-body">
     <nav aria-label="Ana menü">
       <ul class="menu-links" id="menu">
+        <li><a href="#hakkimizda">Hakkımızda</a></li>
         <li><a href="#hizmetler">Hizmetler</a></li>
         <li><a href="#performans">Performans pazarlama</a></li>
         <li><a href="#fiyatlar">Paketler</a></li>
         <li><a href="#sss">SSS</a></li>
-        <li><a href="#hakkimizda">Hakkımızda</a></li>
         <li><a href="#iletisim">İletişim</a></li>
       </ul>
     </nav>
@@ -325,7 +330,7 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
     <div class="sh-chap" data-r="0,.17">
       <p class="sh-num">Samsun · Dijital ajans</p>
       <h1>Markanın<br>yeni günü<span class="dot">.</span></h1>
-      <p class="sh-lead">Yerel işletmeler için web siteleri, sosyal medya yönetimi ve performans pazarlama. Modern, hızlı ve esnaf bütçesine uygun.</p>
+      <p class="sh-lead">Eski alışkanlıklarınızı bırakmadan yeniliğe ayak uydurun. Siteniz, sosyal medyanız ve reklamlarınız bizde.</p>
       <div class="sh-ctas">
         <a class="btn btn-turk" href="#iletisim">Projenizi konuşalım <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-line" href="#fiyatlar">Paketleri görün</a>
@@ -349,11 +354,20 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
       </div>
     </div>
 
-    <a class="sh-skip" id="shSkip" href="#hizmetler">Animasyonu geç <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    <a class="sh-skip" id="shSkip" href="#hakkimizda">Animasyonu geç <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     <div class="sh-hint" id="shHint" aria-hidden="true">Kaydırın<i></i></div>
     <div class="sh-bar" id="shBar"></div>
   </div>
 </section>
+<section class="hk" id="hakkimizda">
+  <div class="tx">
+    <h2>Alışkanlıklarınız kalsın, işiniz yenilensin.</h2>
+    <p>Müşterinizi adıyla karşılıyor, siparişi deftere yazıyorsanız bunları değiştirmenize gerek yok. Biz yanına yenisini ekliyoruz. Sizi Google’da bulan müşteri yine sizi arar, yine dükkânınıza gelir.</p>
+    <p class="kim"><strong>ONN Agency, 2026’da Samsun’da kuruldu.</strong> Dükkânınıza gelir, işinizi yerinde görürüz. Baştan sona tek muhatabınız olur.</p>
+  </div>
+  <div class="da"><svg viewBox="0 60 600 320" role="img" aria-label="Alışkanlık ve yenilik iki daire; kesiştikleri yerde ONN var" id="daireler"><defs><clipPath id="dk"><circle cx="150" cy="220" r="150"/></clipPath></defs><circle class="sol" cx="150" cy="220" r="150" fill="#040605"/><circle class="sag" cx="450" cy="220" r="150" fill="#0DBCC7"/><circle class="sag" cx="450" cy="220" r="150" fill="#FFFFFF" clip-path="url(#dk)"/><g clip-path="url(#dk)" style="--logo-serit:#040605"><use href="#onn-sembol" x="262" y="197.7" width="76" height="44.6"/></g><text x="148" y="230" fill="#FFFFFF">Alışkanlık</text><text x="452" y="230" fill="#040605">Yenilik</text></svg></div>
+</section>
+
 <section class="hz" id="hizmetler">
   <div class="wrap">
     <h2>Dijitalde ihtiyacınız olan her şey, tek yerde.</h2>
@@ -394,14 +408,6 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
   </div>
 </section>
 
-<section class="hk" id="hakkimizda">
-  <div class="tx">
-    <h2>Karadeniz’den, yerel işletmeler için.</h2>
-    <p><strong>ONN Agency, 2026’da Samsun’da kuruldu.</strong> Mahalledeki kafenin, çiçekçinin de büyük markalar kadar düzgün ve güven veren bir dijital yüzü olsun istiyoruz. Dükkânınıza gelir, işinizi yerinde görürüz. İşin başından sonuna tek muhatabınız olur.</p>
-  </div>
-  <div class="da"><svg viewBox="0 60 600 320" role="img" aria-label="Siz ve ONN: kesişen iki daire" id="daireler"><defs><clipPath id="dk"><circle cx="150" cy="220" r="150"/></clipPath></defs><circle class="sol" cx="150" cy="220" r="150" fill="#040605"/><circle class="sag" cx="450" cy="220" r="150" fill="#0DBCC7"/><circle class="sag" cx="450" cy="220" r="150" fill="#FFFFFF" clip-path="url(#dk)"/><text x="138" y="232" fill="#FFFFFF">Siz</text><text x="462" y="232" fill="#040605">ONN</text></svg></div>
-</section>
-
 <section class="il" id="iletisim">
   <div class="wrap">
     <h2>Sıradaki proje sizinki olsun.</h2>
@@ -421,7 +427,7 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
   <div class="wrap">
     <div class="foot">
       <svg class="logo-tam" viewBox="0 0 757 610" role="img" aria-label="ONN Agency"><use href="#onn-logo"/></svg>
-      <nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="performans/">Performans pazarlama</a><a href="#fiyatlar">Paketler</a><a href="#sss">SSS</a><a href="#hakkimizda">Hakkımızda</a><a href="#iletisim">İletişim</a></nav>
+      <nav aria-label="Alt menü"><a href="#hakkimizda">Hakkımızda</a><a href="#hizmetler">Hizmetler</a><a href="performans/">Performans pazarlama</a><a href="#fiyatlar">Paketler</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
       <span>Samsun</span>
     </div>
     <p class="legal">© <span id="yil">2026</span> ONN Agency. Tüm hakları saklıdır. Bu sitedeki tasarım, metin ve görsellerin izinsiz kopyalanması ve kullanılması yasaktır. <a href="gizlilik.html">Gizlilik ve Çerez Politikası</a> · <button type="button" id="ckOpen">Çerez tercihleri</button></p>
@@ -484,8 +490,8 @@ h2{font-size:clamp(40px,6.2vw,86px);line-height:.96;letter-spacing:-.05em}
 </script>
 <script>
 /* iki daire: bölüm görününce birbirine yaklaşır ve kesişir */
-(function(){var g=document.getElementById('daireler');if(!g)return;var L=g.querySelectorAll('.sol,#dk circle'),R=g.querySelectorAll('.sag'),t=g.querySelectorAll('text');
-function koy(k){var x=150+k*65;L.forEach(function(c){c.setAttribute('cx',x)});R.forEach(function(c){c.setAttribute('cx',600-x)});t[0].setAttribute('x',x-32*k);t[1].setAttribute('x',600-x+32*k)}
+(function(){var g=document.getElementById('daireler');if(!g)return;var L=g.querySelectorAll('.sol,#dk circle'),R=g.querySelectorAll('.sag');
+function koy(k){var x=150+k*52;L.forEach(function(c){c.setAttribute('cx',x)});R.forEach(function(c){c.setAttribute('cx',600-x)})}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){koy(1);return}koy(0);
 new IntersectionObserver(function(e,o){if(!e[0].isIntersecting)return;o.disconnect();var b=null;requestAnimationFrame(function f(z){b=b||z;var p=Math.min(1,(z-b)/1200);koy(p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2);if(p<1)requestAnimationFrame(f)})},{threshold:.4}).observe(g)})();
 </script>
